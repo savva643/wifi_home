@@ -1,0 +1,25 @@
+"/Users/bartenevsavva/.pub-cache/hosted/pub.dev/webview_flutter_wkwebview-3.22.0/darwin/webview_flutter_wkwebview/Sources/webview_flutter_wkwebview/StructWrappers.swift":
+  dependencies: "/Volumes/MacOSdata/wifi/build/macos/Build/Intermediates.noindex/Pods.build/Debug/webview_flutter_wkwebview.build/Objects-normal/x86_64/StructWrappers.d"
+  diagnostics: "/Volumes/MacOSdata/wifi/build/macos/Build/Intermediates.noindex/Pods.build/Debug/webview_flutter_wkwebview.build/Objects-normal/x86_64/StructWrappers.dia"
+  swift-dependencies: "/Volumes/MacOSdata/wifi/build/macos/Build/Intermediates.noindex/Pods.build/Debug/webview_flutter_wkwebview.build/Objects-normal/x86_64/StructWrappers.swiftdeps"
+  object: "/Volumes/MacOSdata/wifi/build/macos/Build/Intermediates.noindex/Pods.build/Debug/webview_flutter_wkwebview.build/Objects-normal/x86_64/StructWrappers.o"
+"/Users/bartenevsavva/.pub-cache/hosted/pub.dev/webview_flutter_wkwebview-3.22.0/darwin/webview_flutter_wkwebview/Sources/webview_flutter_wkwebview/UIDelegateProxyAPIDelegate.swift":
+  object: "/Volumes/MacOSdata/wifi/build/macos/Build/Intermediates.noindex/Pods.build/Debug/webview_flutter_wkwebview.build/Objects-normal/x86_64/UIDelegateProxyAPIDelegate.o"
+  dependencies: "/Volumes/MacOSdata/wifi/build/macos/Build/Intermediates.noindex/Pods.build/Debug/webview_flutter_wkwebview.build/Objects-normal/x86_64/UIDelegateProxyAPIDelegate.d"
+  swift-dependencies: "/Volumes/MacOSdata/wifi/build/macos/Build/Intermediates.noindex/Pods.build/Debug/webview_flutter_wkwebview.build/Objects-normal/x86_64/UIDelegateProxyAPIDelegate.swiftdeps"
+  diagnostics: "/Volumes/MacOSdata/wifi/build/macos/Build/Intermediates.noindex/Pods.build/Debug/webview_flutter_wkwebview.build/Objects-normal/x86_64/UIDelegateProxyAPIDelegate.dia"
+"/Users/bartenevsavva/.pub-cache/hosted/pub.dev/webview_flutter_wkwebview-3.22.0/darwin/webview_flutter_wkwebview/Sources/webview_flutter_wkwebview/SecWrappers.swift":
+  dependencies: "/Volumes/MacOSdata/wifi/build/macos/Build/Intermediates.noindex/Pods.build/Debug/webview_flutter_wkwebview.build/Objects-normal/x86_64/SecWrappers.d"
+  swift-dependencies: "/Volumes/MacOSdata/wifi/build/macos/Build/Intermediates.noindex/Pods.build/Debug/webview_flutter_wkwebview.build/Objects-normal/x86_64/SecWrappers.swiftdeps"
+  diagnostics: "/Volumes/MacOSdata/wifi/build/macos/Build/Intermediates.noindex/Pods.build/Debug/webview_flutter_wkwebview.build/Objects-normal/x86_64/SecWrappers.dia"
+  object: "/Volumes/MacOSdata/wifi/build/macos/Build/Intermediates.noindex/Pods.build/Debug/webview_flutter_wkwebview.build/Objects-normal/x86_64/SecWrappers.o"
+"/Users/bartenevsavva/.pub-cache/hosted/pub.dev/webview_flutter_wkwebview-3.22.0/darwin/webview_flutter_wkwebview/Sources/webview_flutter_wkwebview/SecurityOriginProxyAPIDelegate.swift":
+  diagnostics: "/Volumes/MacOSdata/wifi/build/macos/Build/Intermediates.noindex/Pods.build/Debug/webview_flutter_wkwebview.build/Objects-normal/x86_64/SecurityOriginProxyAPIDelegate.dia"
+  dependencies: "/Volumes/MacOSdata/wifi/build/macos/Build/Intermediates.noindex/Pods.build/Debug/webview_flutter_wkwebview.build/Objects-normal/x86_64/SecurityOriginProxyAPIDelegate.d"
+  swift-dependencies: "/Volumes/MacOSdata/wifi/build/macos/Build/Intermediates.noindex/Pods.build/Debug/webview_flutter_wkwebview.build/Objects-normal/x86_64/SecurityOriginProxyAPIDelegate.swiftdeps"
+  object: "/Volumes/MacOSdata/wifi/build/macos/Build/Intermediates.noindex/Pods.build/Debug/webview_flutter_wkwebview.build/Objects-normal/x86_64/SecurityOriginProxyAPIDelegate.o"
+"/Users/bartenevsavva/.pub-cache/hosted/pub.dev/webview_flutter_wkwebview-3.22.0/darwin/webview_flutter_wkwebview/Sources/webview_flutter_wkwebview/SecTrustProxyAPIDelegate.swift":
+  object: "/Volumes/MacOSdata/wifi/build/macos/Build/Intermediates.noindex/Pods.build/Debug/webview_flutter_wkwebview.build/Objects-normal/x86_64/SecTrustProxyAPIDelegate.o"
+  swift-dependencies: "/Volumes/MacOSdata/wifi/build/macos/Build/Intermediates.noindex/Pods.build/Debug/webview_flutter_wkwebview.build/Objects-normal/x86_64/SecTrustProxyAPIDelegate.swiftdeps"
+  diagnostics: "/Volumes/MacOSdata/wifi/build/macos/Build/Intermediates.noindex/Pods.build/Debug/webview_flutter_wkwebview.build/Objects-normal/x86_64/SecTrustProxyAPIDelegate.dia"
+  dependencies: "/Volumes/MacOSdata/wifi/build/macos/Build/Intermediates.noindex/Pods.build/Debug/webview_flutter_wkwebview.build/Objects-normal/x86_64/SecTrustProxyAPIDelegate.d"

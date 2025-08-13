@@ -1,0 +1,9 @@
+version: "Apple Swift version 5.7.2 (swiftlang-5.7.2.135.5 clang-1400.0.29.51)"
+options: "ddd10ae8a0921c513ca6f29b698b911d4c7d2233262fe245f5d99973df692e54"
+build_start_time: [1751211047, 799437046]
+build_end_time: [1751211048, 506158828]
+inputs:
+  ? "/Users/bartenevsavva/.pub-cache/hosted/pub.dev/shared_preferences_foundation-2.5.4/darwin/shared_preferences_foundation/Sources/shared_preferences_foundation/SharedPreferencesPlugin.swift"
+  : [1739953663, 626256704]
+  ? "/Users/bartenevsavva/.pub-cache/hosted/pub.dev/shared_preferences_foundation-2.5.4/darwin/shared_preferences_foundation/Sources/shared_preferences_foundation/messages.g.swift"
+  : [1739953663, 628063201]

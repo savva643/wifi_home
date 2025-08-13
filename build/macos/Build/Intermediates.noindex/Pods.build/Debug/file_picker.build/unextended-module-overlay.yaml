@@ -1,0 +1,14 @@
+{
+  'version': 0,
+  'use-external-names': 'false',
+  'case-sensitive': 'false',
+  'roots': [{
+    'type': 'directory',
+    'name': "/Volumes/MacOSdata/wifi/build/macos/Build/Products/Debug/file_picker/file_picker.framework/Modules"
+    'contents': [{
+      'type': 'file',
+      'name': "module.modulemap",
+      'external-contents': "/Volumes/MacOSdata/wifi/build/macos/Build/Intermediates.noindex/Pods.build/Debug/file_picker.build/unextended-module.modulemap",
+    }]
+  }]
+}

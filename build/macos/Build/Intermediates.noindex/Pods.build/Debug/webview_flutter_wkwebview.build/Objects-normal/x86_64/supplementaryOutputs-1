@@ -1,0 +1,30 @@
+"/Users/bartenevsavva/.pub-cache/hosted/pub.dev/webview_flutter_wkwebview-3.22.0/darwin/webview_flutter_wkwebview/Sources/webview_flutter_wkwebview/FlutterAssetManager.swift":
+  dependencies: "/Volumes/MacOSdata/wifi/build/macos/Build/Intermediates.noindex/Pods.build/Debug/webview_flutter_wkwebview.build/Objects-normal/x86_64/FlutterAssetManager.d"
+  swift-dependencies: "/Volumes/MacOSdata/wifi/build/macos/Build/Intermediates.noindex/Pods.build/Debug/webview_flutter_wkwebview.build/Objects-normal/x86_64/FlutterAssetManager.swiftdeps"
+  diagnostics: "/Volumes/MacOSdata/wifi/build/macos/Build/Intermediates.noindex/Pods.build/Debug/webview_flutter_wkwebview.build/Objects-normal/x86_64/FlutterAssetManager.dia"
+  object: "/Volumes/MacOSdata/wifi/build/macos/Build/Intermediates.noindex/Pods.build/Debug/webview_flutter_wkwebview.build/Objects-normal/x86_64/FlutterAssetManager.o"
+"/Users/bartenevsavva/.pub-cache/hosted/pub.dev/webview_flutter_wkwebview-3.22.0/darwin/webview_flutter_wkwebview/Sources/webview_flutter_wkwebview/AuthenticationChallengeResponseProxyAPIDelegate.swift":
+  diagnostics: "/Volumes/MacOSdata/wifi/build/macos/Build/Intermediates.noindex/Pods.build/Debug/webview_flutter_wkwebview.build/Objects-normal/x86_64/AuthenticationChallengeResponseProxyAPIDelegate.dia"
+  dependencies: "/Volumes/MacOSdata/wifi/build/macos/Build/Intermediates.noindex/Pods.build/Debug/webview_flutter_wkwebview.build/Objects-normal/x86_64/AuthenticationChallengeResponseProxyAPIDelegate.d"
+  object: "/Volumes/MacOSdata/wifi/build/macos/Build/Intermediates.noindex/Pods.build/Debug/webview_flutter_wkwebview.build/Objects-normal/x86_64/AuthenticationChallengeResponseProxyAPIDelegate.o"
+  swift-dependencies: "/Volumes/MacOSdata/wifi/build/macos/Build/Intermediates.noindex/Pods.build/Debug/webview_flutter_wkwebview.build/Objects-normal/x86_64/AuthenticationChallengeResponseProxyAPIDelegate.swiftdeps"
+"/Users/bartenevsavva/.pub-cache/hosted/pub.dev/webview_flutter_wkwebview-3.22.0/darwin/webview_flutter_wkwebview/Sources/webview_flutter_wkwebview/FrameInfoProxyAPIDelegate.swift":
+  dependencies: "/Volumes/MacOSdata/wifi/build/macos/Build/Intermediates.noindex/Pods.build/Debug/webview_flutter_wkwebview.build/Objects-normal/x86_64/FrameInfoProxyAPIDelegate.d"
+  swift-dependencies: "/Volumes/MacOSdata/wifi/build/macos/Build/Intermediates.noindex/Pods.build/Debug/webview_flutter_wkwebview.build/Objects-normal/x86_64/FrameInfoProxyAPIDelegate.swiftdeps"
+  diagnostics: "/Volumes/MacOSdata/wifi/build/macos/Build/Intermediates.noindex/Pods.build/Debug/webview_flutter_wkwebview.build/Objects-normal/x86_64/FrameInfoProxyAPIDelegate.dia"
+  object: "/Volumes/MacOSdata/wifi/build/macos/Build/Intermediates.noindex/Pods.build/Debug/webview_flutter_wkwebview.build/Objects-normal/x86_64/FrameInfoProxyAPIDelegate.o"
+"/Users/bartenevsavva/.pub-cache/hosted/pub.dev/webview_flutter_wkwebview-3.22.0/darwin/webview_flutter_wkwebview/Sources/webview_flutter_wkwebview/AuthenticationChallengeResponse.swift":
+  diagnostics: "/Volumes/MacOSdata/wifi/build/macos/Build/Intermediates.noindex/Pods.build/Debug/webview_flutter_wkwebview.build/Objects-normal/x86_64/AuthenticationChallengeResponse.dia"
+  object: "/Volumes/MacOSdata/wifi/build/macos/Build/Intermediates.noindex/Pods.build/Debug/webview_flutter_wkwebview.build/Objects-normal/x86_64/AuthenticationChallengeResponse.o"
+  swift-dependencies: "/Volumes/MacOSdata/wifi/build/macos/Build/Intermediates.noindex/Pods.build/Debug/webview_flutter_wkwebview.build/Objects-normal/x86_64/AuthenticationChallengeResponse.swiftdeps"
+  dependencies: "/Volumes/MacOSdata/wifi/build/macos/Build/Intermediates.noindex/Pods.build/Debug/webview_flutter_wkwebview.build/Objects-normal/x86_64/AuthenticationChallengeResponse.d"
+"/Users/bartenevsavva/.pub-cache/hosted/pub.dev/webview_flutter_wkwebview-3.22.0/darwin/webview_flutter_wkwebview/Sources/webview_flutter_wkwebview/FlutterViewFactory.swift":
+  swift-dependencies: "/Volumes/MacOSdata/wifi/build/macos/Build/Intermediates.noindex/Pods.build/Debug/webview_flutter_wkwebview.build/Objects-normal/x86_64/FlutterViewFactory.swiftdeps"
+  object: "/Volumes/MacOSdata/wifi/build/macos/Build/Intermediates.noindex/Pods.build/Debug/webview_flutter_wkwebview.build/Objects-normal/x86_64/FlutterViewFactory.o"
+  dependencies: "/Volumes/MacOSdata/wifi/build/macos/Build/Intermediates.noindex/Pods.build/Debug/webview_flutter_wkwebview.build/Objects-normal/x86_64/FlutterViewFactory.d"
+  diagnostics: "/Volumes/MacOSdata/wifi/build/macos/Build/Intermediates.noindex/Pods.build/Debug/webview_flutter_wkwebview.build/Objects-normal/x86_64/FlutterViewFactory.dia"
+"/Users/bartenevsavva/.pub-cache/hosted/pub.dev/webview_flutter_wkwebview-3.22.0/darwin/webview_flutter_wkwebview/Sources/webview_flutter_wkwebview/ErrorProxyAPIDelegate.swift":
+  swift-dependencies: "/Volumes/MacOSdata/wifi/build/macos/Build/Intermediates.noindex/Pods.build/Debug/webview_flutter_wkwebview.build/Objects-normal/x86_64/ErrorProxyAPIDelegate.swiftdeps"
+  dependencies: "/Volumes/MacOSdata/wifi/build/macos/Build/Intermediates.noindex/Pods.build/Debug/webview_flutter_wkwebview.build/Objects-normal/x86_64/ErrorProxyAPIDelegate.d"
+  object: "/Volumes/MacOSdata/wifi/build/macos/Build/Intermediates.noindex/Pods.build/Debug/webview_flutter_wkwebview.build/Objects-normal/x86_64/ErrorProxyAPIDelegate.o"
+  diagnostics: "/Volumes/MacOSdata/wifi/build/macos/Build/Intermediates.noindex/Pods.build/Debug/webview_flutter_wkwebview.build/Objects-normal/x86_64/ErrorProxyAPIDelegate.dia"

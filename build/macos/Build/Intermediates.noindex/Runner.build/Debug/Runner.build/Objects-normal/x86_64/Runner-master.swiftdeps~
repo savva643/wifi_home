@@ -1,0 +1,8 @@
+version: "Apple Swift version 5.7.2 (swiftlang-5.7.2.135.5 clang-1400.0.29.51)"
+options: "5b1be06ac804fd4e8d911d8370590052214dc04d1094a2bcd404c64bfb5af04e"
+build_start_time: [1751124950, 986988067]
+build_end_time: [1751124951, 133449077]
+inputs:
+  "/Volumes/MacOSdata/wifi/macos/Flutter/GeneratedPluginRegistrant.swift": !private [1751124848, 0]
+  "/Volumes/MacOSdata/wifi/macos/Runner/AppDelegate.swift": !private [1724798730, 0]
+  "/Volumes/MacOSdata/wifi/macos/Runner/MainFlutterWindow.swift": !private [1698270395, 0]

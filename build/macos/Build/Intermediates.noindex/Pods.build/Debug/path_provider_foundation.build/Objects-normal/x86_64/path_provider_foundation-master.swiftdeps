@@ -1,0 +1,9 @@
+version: "Apple Swift version 5.7.2 (swiftlang-5.7.2.135.5 clang-1400.0.29.51)"
+options: "15d4e07da2033107625bd9709aac98d721e24253d2e60fed6c5a69e598ab7b05"
+build_start_time: [1751211047, 799437046]
+build_end_time: [1751211053, 523396968]
+inputs:
+  ? "/Users/bartenevsavva/.pub-cache/hosted/pub.dev/path_provider_foundation-2.4.1/darwin/path_provider_foundation/Sources/path_provider_foundation/PathProviderPlugin.swift"
+  : [1734711150, 789960145]
+  ? "/Users/bartenevsavva/.pub-cache/hosted/pub.dev/path_provider_foundation-2.4.1/darwin/path_provider_foundation/Sources/path_provider_foundation/messages.g.swift"
+  : [1734711150, 791200876]

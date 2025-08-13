@@ -1,0 +1,6 @@
+version: "Apple Swift version 5.7.2 (swiftlang-5.7.2.135.5 clang-1400.0.29.51)"
+options: "b14529a4b8e3bdcf9bd609f09be6395df89004005894a767c09526fbee448718"
+build_start_time: [1751211047, 799437046]
+build_end_time: [1751211048, 554760932]
+inputs:
+  "/Users/bartenevsavva/.pub-cache/hosted/pub.dev/file_picker-10.2.0/macos/file_picker/Sources/file_picker/FilePickerPlugin.swift": [1751120327, 900524616]
